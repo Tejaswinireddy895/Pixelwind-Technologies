@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #111111;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Navbar pulse dot ── */
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.3); }
+}
+
+/* ── Trust bar & marquee ── */
+@keyframes scrollLeft {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ── Tech stack row 1 forward ── */
+@keyframes scrollLeftF {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-33.33%); }
+}
+
+/* ── Tech stack row 2 reverse ── */
+@keyframes scrollLeftR {
+  from { transform: translateX(-33.33%); }
+  to   { transform: translateX(0); }
+}
+
+/* ── Testimonial columns scroll up ── */
+@keyframes scrollUp {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-50%); }
+}
+
+/* ── Testimonial middle column scroll down ── */
+@keyframes scrollDown {
+  from { transform: translateY(-50%); }
+  to   { transform: translateY(0); }
+}
+
+/* ── Responsive helpers ── */
+@media (max-width: 900px) {
+  .desktop-nav  { display: none !important; }
+  .mobile-menu-btn { display: flex !important; }
+}
